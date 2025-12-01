@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Language Learning — Lab 12</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+<main class="container">
+
+  <aside class="levels">
+    <h2>Рівень складності</h2>
+    <label><input type="radio" name="level" value="beginner" checked> Початковий</label>
+    <label><input type="radio" name="level" value="medium"> Середній</label>
+    <label><input type="radio" name="level" value="hard"> Високий</label>
+  </aside>
+
+  <section class="trainer">
+    <div class="card" id="wordCard">
+      <span id="wordText">—</span>
+    </div>
+
+    <div class="navigation">
+      <button id="prevBtn" disabled>←</button>
+      <div class="step"><span id="currentStep">0</span>/<span id="totalSteps">0</span></div>
+      <button id="nextBtn" disabled>→</button>
+    </div>
+
+    <div class="input-row">
+      <input id="translationInput" type="text" placeholder="Введіть переклад...">
+      <button id="checkBtn">Перевірити</button>
+    </div>
+
+    <div class="stats">
+      <div class="correct">Вірно: <span id="correctCount">0</span></div>
+      <div class="incorrect">Невірно: <span id="incorrectCount">0</span></div>
+      <button id="showStatsBtn" class="small">Статистика</button>
+    </div>
+  </section>
+
+</main>
+
+<div class="modal" id="resultModal" aria-hidden="true">
+  <div class="modal-content">
+    <h3>Результат</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button id="restartBtn">Почати заново</button>
+      <button id="closeModalBtn">Закрити</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
